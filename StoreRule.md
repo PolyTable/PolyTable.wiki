@@ -1,6 +1,8 @@
 # 용어정리
 
-
+ *업체의 소유주(Owner)는 회원가입 된 회원(Member)를 의미함.
+ > 소유주(Owner) == 회원(Member)
+ * CRN(Company Registration Number)은 사업자등록번호를 의미함.
 
 # 공통조건
 
@@ -30,6 +32,7 @@
  
  필수 입력 데이터가 존재하지 않거나(null) 조회한 사업자와 계정의 정보가 맞지 않을 경우 400(BAD REQUEST) 반환
 
+
 # 1. 업체 수정
 
  * 업종변경,매각 또는 운영정책 변경 등으로 인해 교체된 정보를 반영할 수 있음.
@@ -42,6 +45,8 @@
    3. 업체 영업 시작시간
    4. 업체 영업 종료시간
 
+### 업체 수정 예시
+
  url : http://localhost:xxxx/api/stores (PUT)
  
  body : `{ "storeInfo" : {"CRN" : "xxx-xx-xxxxx", "storeTelNo" : "xxx-xxx-xxxx", "openTime" : "hh:mm", "closeTime" : "hh:mm"}}`
@@ -50,9 +55,12 @@
  
  CRN = null 또는 기존과 동일한 경우 기타 정보만 해당 업체에 반영.
 
+
 # 2. 업체 삭제
 
  * 로그인 중인 계정의 업체 폐업으로 인한 업체 삭제가 가능함.
+
+### 업체 삭제 예시
 
  url : http://localhost:xxxx/api/stores (DELETE)
  성공시 상태값 : 200(OK)
@@ -68,6 +76,8 @@
   4. 업체 전화번호
   5. 영업 시작시간
   6. 영업 종료시간
+
+### 업체 정보 조회 예시
 
  url : http://localhost:xxxx/api/stores (GET)
 
