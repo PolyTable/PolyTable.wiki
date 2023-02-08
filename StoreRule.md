@@ -1,6 +1,6 @@
 # 용어정리
 
- *업체의 소유주(Owner)는 회원가입 된 회원(Member)를 의미함.
+ * 업체의 소유주(Owner)는 회원가입 된 회원(Member)를 의미함.
  > 소유주(Owner) == 회원(Member)
  * CRN(Company Registration Number)은 사업자등록번호를 의미함.
 
