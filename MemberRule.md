@@ -28,7 +28,6 @@
  url : http://localhost:xxxx/api/members (POST)
  body : `{ "member" : { "email" : "test@test.test", "loginId" : "testId", "pwd" : "test", "birthDate" : "yyyy-MM-dd", "telNo" : "xxx-xxxx-xxxx"}}`
 
- 성공시 상태값 : 200(OK)
 
 # 1. 로그인
 
@@ -36,14 +35,13 @@
  url : http://localhost:xxxx/api/login (POST)
  body : `{"loginInfo" : { "loginId" : "testId", "pwd" : "test"}}`
 
- 성공시 상태값 : 200(OK)
 
 # 2. 로그아웃
 
 
 > * 로그인한 상태만 로그아웃 가능
 
- url : http://localhost:xxxx/api/logout (PUT)
+ url : http://localhost:xxxx/api/logout (DELETE)
 
 # 3. 회원탈퇴
 
@@ -67,7 +65,7 @@
  url : http://localhost:xxxx/api/members/{id} (PUT)
  body : `{ "modified" : {"id" : "0", "pwd" : "test1"}}`
 
- 성공시 상태값 : 200(OK)
+
 
 # 5. 회원정보 조회
  * 로그인한 상태의 회원은 자신의 정보를 조회할 수 있음.
@@ -88,7 +86,7 @@
                     "name" : "testName", "birthDate" : "yyyy-MM-dd", "telNo" : "xxx-xxxx-xxxx"}, "storeInfo" : {"CRN" : "xxx-xx-xxxxx", 
                      "address" : "대전광역시 동구 가양동 우암로 352-21", "storeTelNo" : "xxx-xxx-xxxx", "openTime" : "hh:mm", "closeTime : "hh:mm"} }]`
 
- 성공시 상태값 : 200(OK)
+
 
 # 6. 아이디 찾기
  * 아이디를 잊어버린 회원은 가입에 사용한 이메일을 통해 잊어버린 아이디를 찾을 수 있음.
@@ -99,7 +97,7 @@
  url : http://localhost:xxxx/api/lost/id (POST)
  body : `{ "targetInfo" : {"email" : "test@test.com"}}`
 
- 성공시 상태값 : 200(OK)
+
 
 # 7. 비밀번호 찾기
  * 비밀번호를 잊어버린 회원은 가입에 사용한 이메일과 로그인 아이디를 통해 잊어버린 아이디를 찾을 수 있음.
@@ -110,4 +108,3 @@
  url : http://localhost:xxxx/api/lost/pwd (POST)
  body : `{ "targetInfo" : {"email" : "test@test.com", "loginId" : "testId"}}`
 
- 성공시 상태값 : 200(OK)
