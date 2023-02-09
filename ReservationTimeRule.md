@@ -2,9 +2,7 @@
 자신의 가게의 예약시간 생성   
 URL : /api/reservationTime (POST)   
 
-입력 데이터  
-* time
-* maximumHeads  
+Body : startTime : '12 : 30', endTime : '13 : 30',  maximumHeads  
 
 
 ### 예약시간 조회   
