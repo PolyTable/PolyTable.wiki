@@ -94,7 +94,7 @@
 
 ### 아이디 찾기 예시
 
- url : http://localhost:xxxx/api/lost/id (POST)
+ url : http://localhost:xxxx/api/lost/id (GET)
  body : `{ "targetInfo" : {"email" : "test@test.com"}}`
 
 
@@ -105,6 +105,6 @@
 
 ### 아이디 찾기 예시
 
- url : http://localhost:xxxx/api/lost/pwd (POST)
+ url : http://localhost:xxxx/api/lost/pwd (GET)
  body : `{ "targetInfo" : {"email" : "test@test.com", "loginId" : "testId"}}`
 
