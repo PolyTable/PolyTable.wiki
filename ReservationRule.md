@@ -4,7 +4,7 @@
 
 ### 예약생성   
 예약생성시 해당 시간에 입력한 인원을 수용할 수 있는지 유효성 검사    
-고객 방문횟수 1증가
+고객 방문횟수 1증가     
 URL : /api/reservation/{reservationsTimeId} (POST)  
 Body : `"phone" : "010-1234-5678", "heads" : "3"`   
  
