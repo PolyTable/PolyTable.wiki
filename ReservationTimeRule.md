@@ -10,7 +10,7 @@ URL : /api/reservationTime (GET)
 
 
 ### 예약시간 변경  
-예약시간 변경 전 자신의 가게의 예약시간이 맞는지 검증
+예약시간 변경 전 자신의 가게의 예약시간이 맞는지 검증  
 URL : /api/reservationTime/{reservationTimeId} (PUT)  
 Body : `"startTime" : "13 : 30", "endTime" : "15 : 30",  "maximumHeads" : "10"`     
  
