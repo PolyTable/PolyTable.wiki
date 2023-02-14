@@ -20,6 +20,10 @@ Body : `"phone" : "010-1234-5678", "heads" : "3"`
 URL : /api/reservation/{reservationId} (GET)  
 
 
+### 예약전체조회   
+URL : /api/reservation (GET)  
+
+
 ### 예약삭제   
 고객 방문횟수 1감소  
 고객 예약취소횟수 1증가    
